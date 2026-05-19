@@ -1,0 +1,19 @@
+# SASRec @ Amazon Prime Pantry
+model: SASRec
+
+load_col:
+    inter: [user_id, item_id, rating, timestamp]
+unused_col: 
+    inter: [rating]
+
+# learning_rate: 1e-4
+# 09 Feb 05:35    INFO  best valid : OrderedDict([('recall@10', 0.1137), ('recall@20', 0.1453), ('ndcg@10', 0.0711), ('ndcg@20', 0.0791), ('mrr@10', 0.058), ('mrr@20', 0.0601), ('itemcoverage@10', 0.8186), ('itemcoverage@20', 0.8679), ('averagepopularity@10', 100.264), ('averagepopularity@20', 93.042)])
+# 09 Feb 05:35    INFO  test result: OrderedDict([('recall@10', 0.0896), ('recall@20', 0.1165), ('ndcg@10', 0.058), ('ndcg@20', 0.0648), ('mrr@10', 0.0482), ('mrr@20', 0.0501), ('itemcoverage@10', 0.84), ('itemcoverage@20', 0.8914), ('averagepopularity@10', 92.9733), ('averagepopularity@20', 87.0075)])
+
+learning_rate: 3e-4
+# 09 Feb 04:37    INFO  best valid : OrderedDict([('recall@10', 0.1134), ('recall@20', 0.1474), ('ndcg@10', 0.071), ('ndcg@20', 0.0795), ('mrr@10', 0.0579), ('mrr@20', 0.0603), ('itemcoverage@10', 0.8499), ('itemcoverage@20', 0.8884), ('averagepopularity@10', 99.2904), ('averagepopularity@20', 92.3493)])
+# 09 Feb 04:37    INFO  test result: OrderedDict([('recall@10', 0.09), ('recall@20', 0.118), ('ndcg@10', 0.0578), ('ndcg@20', 0.0648), ('mrr@10', 0.0478), ('mrr@20', 0.0497), ('itemcoverage@10', 0.8707), ('itemcoverage@20', 0.9124), ('averagepopularity@10', 91.6388), ('averagepopularity@20', 85.9575)])
+
+# learning_rate: 5e-4
+# 09 Feb 04:51    INFO  best valid : OrderedDict([('recall@10', 0.115), ('recall@20', 0.1483), ('ndcg@10', 0.0706), ('ndcg@20', 0.079), ('mrr@10', 0.0569), ('mrr@20', 0.0592), ('itemcoverage@10', 0.932), ('itemcoverage@20', 0.9579), ('averagepopularity@10', 89.6753), ('averagepopularity@20', 84.7275)])
+# 09 Feb 04:51    INFO  test result: OrderedDict([('recall@10', 0.0892), ('recall@20', 0.1172), ('ndcg@10', 0.0571), ('ndcg@20', 0.0641), ('mrr@10', 0.0471), ('mrr@20', 0.049), ('itemcoverage@10', 0.9509), ('itemcoverage@20', 0.9729), ('averagepopularity@10', 81.2253), ('averagepopularity@20', 77.9651)])

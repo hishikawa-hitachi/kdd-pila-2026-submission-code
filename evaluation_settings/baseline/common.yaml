@@ -1,0 +1,22 @@
+# common @ ML-1M, Amazon Prime Pantry
+
+user_inter_num_interval: "[5,inf)"
+item_inter_num_interval: "[5,inf)"
+val_interval:
+    rating: "[3,inf)"
+
+hidden_size: 64
+epochs: 500
+
+eval_args: 
+  split: {'RS': [0.8, 0.1, 0.1]}
+  order: TO
+  group_by: user
+  mode: 
+    valid: full
+    test: full
+
+topk: [10, 20]
+metrics: ['Recall', 'NDCG', 'MRR', 'ItemCoverage', 'AveragePopularity']
+eval_step: 1
+valid_metric: NDCG@10

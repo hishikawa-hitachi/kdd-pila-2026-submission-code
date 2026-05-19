@@ -1,0 +1,11 @@
+# common @ ML-1M
+
+# Please save dataset in 'dataset/' folder as ml-1m folder
+# https://github.com/RUCAIBox/RecSysDatasets
+dataset: ml-1m
+data_path: 'dataset/'
+
+MAX_ITEM_LIST_LENGTH: 200
+train_batch_size: 4096
+
+stopping_step: 10

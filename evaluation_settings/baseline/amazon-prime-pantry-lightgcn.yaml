@@ -1,0 +1,17 @@
+# LightGCN @ Amazon Prime Pantry
+model: LightGCN
+
+load_col:
+    inter: [user_id, item_id, rating, timestamp]
+unused_col: 
+    inter: [rating]
+
+eval_batch_size: 4096000
+
+learning_rate: 1e-3
+n_layers: 3
+reg_weight: 1e-3
+
+
+# 09 Feb 03:59    INFO  best valid : OrderedDict([('recall@10', 0.0805), ('recall@20', 0.1011), ('ndcg@10', 0.0594), ('ndcg@20', 0.0647), ('mrr@10', 0.0538), ('mrr@20', 0.0553), ('itemcoverage@10', 0.8383), ('itemcoverage@20', 0.9369), ('averagepopularity@10', 120.5902), ('averagepopularity@20', 107.7076)])
+# 09 Feb 03:59    INFO  test result: OrderedDict([('recall@10', 0.0357), ('recall@20', 0.0526), ('ndcg@10', 0.0229), ('ndcg@20', 0.0272), ('mrr@10', 0.0193), ('mrr@20', 0.0206), ('itemcoverage@10', 0.8385), ('itemcoverage@20', 0.9369), ('averagepopularity@10', 120.2156), ('averagepopularity@20', 107.4827)])

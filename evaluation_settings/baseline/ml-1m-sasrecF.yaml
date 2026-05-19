@@ -1,0 +1,15 @@
+# SASRecF @ ML-1M
+model: SASRecF
+
+load_col:
+    inter: [user_id, item_id, rating, timestamp]
+    item: [item_id, genre]
+selected_features: ['genre']
+pooling_mode: 'sum'
+unused_col: 
+    inter: [rating]
+
+learning_rate: 0.001
+
+# 09 Feb 12:09    INFO  best valid : OrderedDict([('recall@10', 0.244), ('recall@20', 0.3533), ('ndcg@10', 0.1302), ('ndcg@20', 0.1578), ('mrr@10', 0.0958), ('mrr@20', 0.1033), ('itemcoverage@10', 0.8966), ('itemcoverage@20', 0.9429), ('averagepopularity@10', 576.1829), ('averagepopularity@20', 557.3503)])
+# 09 Feb 12:09    INFO  test result: OrderedDict([('recall@10', 0.2125), ('recall@20', 0.3093), ('ndcg@10', 0.1131), ('ndcg@20', 0.1375), ('mrr@10', 0.0831), ('mrr@20', 0.0897), ('itemcoverage@10', 0.9144), ('itemcoverage@20', 0.9583), ('averagepopularity@10', 548.6458), ('averagepopularity@20', 531.4908)])

@@ -1,0 +1,27 @@
+[project]
+name = "llmar"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.9.*"
+dependencies = [
+    "numpy==1.*",
+    "torch>=1.10.0, <2.6", # Upper bound is for torch.load compatibility.
+    "recbole==1.2.1",
+    "scipy==1.12.*",
+    "lightgbm>=4.6.0",
+    "xgboost>=2.1.4",
+    "lancedb>=0.25.3",
+    "transformers>=4.57.3",
+    "sentence-transformers>=5.1.2",
+    "accelerate>=1.10.1",
+    "litellm>=1.80.11",
+    "boto3>=1.42.16",
+    "tqdm>=4.67.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+    "pytest-asyncio>=0.24.0",
+]

@@ -1,0 +1,22 @@
+# SASRecF @ Amazon Prime Pantry
+model: SASRecF
+
+load_col:
+    inter: [user_id, item_id, rating, timestamp]
+    item: [item_id,  brand, sales_type]
+selected_features: [brand, sales_type]
+pooling_mode: 'sum'
+unused_col: 
+    inter: [rating]
+
+# learning_rate: 0.0001
+# 09 Feb 05:39    INFO  best valid : OrderedDict([('recall@10', 0.1058), ('recall@20', 0.134), ('ndcg@10', 0.0745), ('ndcg@20', 0.0816), ('mrr@10', 0.065), ('mrr@20', 0.0669), ('itemcoverage@10', 0.7061), ('itemcoverage@20', 0.8048), ('averagepopularity@10', 90.2006), ('averagepopularity@20', 82.8041)])
+# 09 Feb 05:39    INFO  test result: OrderedDict([('recall@10', 0.0849), ('recall@20', 0.1051), ('ndcg@10', 0.0619), ('ndcg@20', 0.067), ('mrr@10', 0.0549), ('mrr@20', 0.0563), ('itemcoverage@10', 0.7093), ('itemcoverage@20', 0.8126), ('averagepopularity@10', 84.3425), ('averagepopularity@20', 77.7316)])
+
+learning_rate: 0.0003
+# 09 Feb 04:40    INFO  best valid : OrderedDict([('recall@10', 0.107), ('recall@20', 0.1344), ('ndcg@10', 0.0749), ('ndcg@20', 0.0817), ('mrr@10', 0.0651), ('mrr@20', 0.0669), ('itemcoverage@10', 0.7669), ('itemcoverage@20', 0.8662), ('averagepopularity@10', 86.7784), ('averagepopularity@20', 80.3961)])
+# 09 Feb 04:40    INFO  test result: OrderedDict([('recall@10', 0.0859), ('recall@20', 0.1057), ('ndcg@10', 0.0619), ('ndcg@20', 0.0669), ('mrr@10', 0.0546), ('mrr@20', 0.0559), ('itemcoverage@10', 0.7756), ('itemcoverage@20', 0.8683), ('averagepopularity@10', 80.98), ('averagepopularity@20', 75.5579)])
+
+# learning_rate: 0.0005
+# 09 Feb 04:50    INFO  best valid : OrderedDict([('recall@10', 0.1067), ('recall@20', 0.1354), ('ndcg@10', 0.0746), ('ndcg@20', 0.0818), ('mrr@10', 0.0648), ('mrr@20', 0.0667), ('itemcoverage@10', 0.7828), ('itemcoverage@20', 0.8755), ('averagepopularity@10', 87.0576), ('averagepopularity@20', 80.6877)])
+# 09 Feb 04:50    INFO  test result: OrderedDict([('recall@10', 0.0852), ('recall@20', 0.1074), ('ndcg@10', 0.0613), ('ndcg@20', 0.0669), ('mrr@10', 0.054), ('mrr@20', 0.0555), ('itemcoverage@10', 0.7883), ('itemcoverage@20', 0.8753), ('averagepopularity@10', 81.0264), ('averagepopularity@20', 75.6395)])

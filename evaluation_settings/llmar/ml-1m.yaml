@@ -1,0 +1,6 @@
+# common @ ML-1M
+
+# Please save dataset in 'dataset/' folder as ml-1m folder
+# https://github.com/RUCAIBox/RecSysDatasets
+dataset: ml-1m
+data_path: 'dataset/'

@@ -1,0 +1,11 @@
+# Common @ Amazon Prime Pantry
+
+# Please save dataset in 'dataset/' folder as Amazon_Prime_Pantry folder
+# https://github.com/RUCAIBox/RecSysDatasets
+dataset: Amazon_Prime_Pantry
+data_path: 'dataset/'
+
+MAX_ITEM_LIST_LENGTH: 50
+train_batch_size: 1024
+
+stopping_step: 20

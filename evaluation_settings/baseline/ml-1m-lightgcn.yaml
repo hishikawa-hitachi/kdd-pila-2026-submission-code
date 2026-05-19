@@ -1,0 +1,16 @@
+# LightGCN @ ML-1M
+model: LightGCN
+
+load_col:
+    inter: [user_id, item_id, rating, timestamp]
+unused_col: 
+    inter: [rating]
+
+eval_batch_size: 4096000
+
+learning_rate: 0.002
+n_layers: 3
+reg_weight: 0.0001
+
+# 09 Feb 02:13    INFO  best valid : OrderedDict([('recall@10', 0.0785), ('recall@20', 0.1357), ('ndcg@10', 0.0826), ('ndcg@20', 0.0992), ('mrr@10', 0.1472), ('mrr@20', 0.1588), ('itemcoverage@10', 0.3482), ('itemcoverage@20', 0.4613), ('averagepopularity@10', 1320.9254), ('averagepopularity@20', 1189.9597)])
+# 09 Feb 02:13    INFO  test result: OrderedDict([('recall@10', 0.0674), ('recall@20', 0.113), ('ndcg@10', 0.0758), ('ndcg@20', 0.0873), ('mrr@10', 0.1412), ('mrr@20', 0.1506), ('itemcoverage@10', 0.351), ('itemcoverage@20', 0.468), ('averagepopularity@10', 1304.2135), ('averagepopularity@20', 1174.8938)])
