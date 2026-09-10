@@ -1,9 +1,21 @@
 [project]
 name = "llmar"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0.0"
+description = "LLMAR: A tuning-free LLM-based recommendation framework for sparse and text-rich industrial domains"
 readme = "README.md"
 requires-python = "==3.9.*"
+authors = [
+    { name = "Ryogo Hishikawa", email = "ryogo.hishikawa.xq@hitachi.com" },
+    { name = "Ichiro Kataoka", email = "ichiro.kataoka.vf@hitachi.com" },
+    { name = "Shinya Yuda", email = "shinya.yuda.cv@hitachi.com" },
+]
+keywords = [
+    "Large Language Model",
+    "Recommendation system",
+    "Generative AI",
+    "Reflection Loop",
+    "Inference Driven Annotation",
+]
 dependencies = [
     "numpy==1.*",
     "torch>=1.10.0, <2.6", # Upper bound is for torch.load compatibility.
@@ -19,6 +31,11 @@ dependencies = [
     "boto3>=1.42.16",
     "tqdm>=4.67.1",
 ]
+
+[project.urls]
+Homepage = "https://github.com/hishikawa-hitachi/llmar"
+Repository = "https://github.com/hishikawa-hitachi/llmar"
+Paper = "https://arxiv.org/abs/2604.16379"
 
 [dependency-groups]
 dev = [

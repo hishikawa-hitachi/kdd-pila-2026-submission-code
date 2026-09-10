@@ -1,9 +1,21 @@
-# KDD PILA 2026 Submission code
+# LLMAR: A Tuning-Free Recommendation Framework for Sparse and Text-Rich Industrial Domains
+
+[![arXiv](https://img.shields.io/badge/arXiv-2604.16379-b31b1b.svg)](https://arxiv.org/abs/2604.16379)
+[![PILA '26 @ KDD 2026](https://img.shields.io/badge/PILA%20'26-KDD%202026-1f6feb.svg)](https://pila26-workshop.github.io/)
+[![Python 3.9](https://img.shields.io/badge/Python-3.9-3776ab.svg)](https://www.python.org/downloads/release/python-390/)
+
+Official implementation of **LLMAR**, accepted at PILA '26: Workshop on Personal Intelligence in the Agentic AI Era, co-located with ACM SIGKDD KDD 2026, Jeju, Republic of Korea, August 10, 2026.
 
 ## Overview
 
+**Paper**: [LLMAR: A Tuning-Free Recommendation Framework for Sparse and Text-Rich Industrial Domains](https://arxiv.org/abs/2604.16379) (arXiv:2604.16379)
+
+**Authors**: Ryogo Hishikawa, Ichiro Kataoka (Hitachi, Ltd. Research and Development Group), Shinya Yuda (Hitachi Power Solutions Co., Ltd.)
+
 This repository provides an implementation of a recommender system that integrates Large Language Models (LLM) and vector database technology.
 Additionally, the evaluation settings used in the paper are described in [evaluation_settings](./evaluation_settings/README.md).
+
+The two public datasets used in the paper (MovieLens-1M and Amazon Pantry) can be reproduced with the configuration files in this repository. The industrial dataset referred to as **ISR** in the paper is proprietary in-house data, so neither the data nor its configuration files are released here.
 
 ## Key Features
 
@@ -30,7 +42,7 @@ Integrates with existing powerful libraries to ensure practicality and performan
 * **Adoption of Dependency Injection (DI) Pattern**:
 Major components are defined as interfaces and can be swapped with arbitrary implementations.
 * **Vector DB**: Provides the `llmar.db.base.DBClient` interface. A [LanceDB](https://github.com/lancedb/lancedb) implementation is provided by default.
-* **LLM**: Provides `llmar.llm.base.LLMClient` or `llmar.llm.task_base.LLMTaskClient` interfaces. Implementations using [transformers](https://www.google.com/search?q=https://github.com/huggingface/transformers) and [boto3](https://www.google.com/search?q=https://github.com/boto/boto3) are provided by default.
+* **LLM**: Provides `llmar.llm.base.LLMClient` or `llmar.llm.task_base.LLMTaskClient` interfaces. Implementations using [transformers](https://github.com/huggingface/transformers) and [boto3](https://github.com/boto/boto3) are provided by default.
 
 * **High Throughput via Asynchronous Processing**:
 All processes, such as retrieval, text generation, and embedding, assume asynchronous execution using `asyncio`. This minimizes I/O latency when using LLM APIs and maximizes throughput.
@@ -137,3 +149,25 @@ To visually verify generated Annotations and Item Descriptions, you can launch a
 
 * **Log Check**: Run various Python scripts in the `scripts` directory to check detailed logs of the recommendation process.
 * **Dataset Reduction**: Use the `drop_user.py` script to reduce the RecBole dataset on a user basis. This enables rapid testing using small-scale datasets.
+
+## Citation
+
+If you use this code or refer to our work, please cite the paper:
+
+```bibtex
+@misc{hishikawa2026llmar,
+  title        = {{LLMAR}: A Tuning-Free Recommendation Framework
+                  for Sparse and Text-Rich Industrial Domains},
+  author       = {Hishikawa, Ryogo and Kataoka, Ichiro and Yuda, Shinya},
+  year         = {2026},
+  eprint       = {2604.16379},
+  archivePrefix= {arXiv},
+  primaryClass = {cs.IR},
+  note         = {Presented at the PILA '26 Workshop at ACM SIGKDD KDD 2026},
+  url          = {https://arxiv.org/abs/2604.16379}
+}
+```
+
+## License
+
+The license for this repository is not finalized yet. Until a `LICENSE` file is added, no license is granted, and the code is published for the purpose of documenting the paper's reproducibility. If you would like to use it, please open an issue or contact the authors.

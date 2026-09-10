@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "LLMAR: A Tuning-Free Recommendation Framework for Sparse and Text-Rich Industrial Domains"
+abstract: "Reference implementation and evaluation settings for LLMAR, a tuning-free LLM-based recommendation framework for sparse and text-rich industrial domains."
+type: software
+authors:
+  - given-names: Ryogo
+    family-names: Hishikawa
+    email: ryogo.hishikawa.xq@hitachi.com
+    affiliation: "Hitachi, Ltd. Research and Development Group"
+  - given-names: Ichiro
+    family-names: Kataoka
+    email: ichiro.kataoka.vf@hitachi.com
+    affiliation: "Hitachi, Ltd. Research and Development Group"
+  - given-names: Shinya
+    family-names: Yuda
+    email: shinya.yuda.cv@hitachi.com
+    affiliation: "Hitachi Power Solutions Co., Ltd."
+repository-code: "https://github.com/hishikawa-hitachi/llmar"
+url: "https://arxiv.org/abs/2604.16379"
+keywords:
+  - Large Language Model
+  - Recommendation system
+  - Generative AI
+  - Reflection Loop
+  - Inference Driven Annotation
+preferred-citation:
+  type: article
+  title: "LLMAR: A Tuning-Free Recommendation Framework for Sparse and Text-Rich Industrial Domains"
+  authors:
+    - given-names: Ryogo
+      family-names: Hishikawa
+      affiliation: "Hitachi, Ltd. Research and Development Group"
+    - given-names: Ichiro
+      family-names: Kataoka
+      affiliation: "Hitachi, Ltd. Research and Development Group"
+    - given-names: Shinya
+      family-names: Yuda
+      affiliation: "Hitachi Power Solutions Co., Ltd."
+  year: 2026
+  journal: "arXiv preprint"
+  url: "https://arxiv.org/abs/2604.16379"
+  identifiers:
+    - type: other
+      value: "arXiv:2604.16379"
+      description: "arXiv preprint identifier"
+  notes: "Presented at the PILA '26 Workshop at ACM SIGKDD KDD 2026"

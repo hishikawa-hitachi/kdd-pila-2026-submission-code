@@ -17,3 +17,6 @@ log_tensorboard
 # Custom directories
 dataset/
 vector_db/
+
+# Local working notes
+request.md

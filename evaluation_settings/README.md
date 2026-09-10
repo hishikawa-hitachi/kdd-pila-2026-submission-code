@@ -1,5 +1,9 @@
 # Experimental Details and Reproducibility
 
+This directory corresponds to the Experiments section of the paper [LLMAR: A Tuning-Free Recommendation Framework for Sparse and Text-Rich Industrial Domains](https://arxiv.org/abs/2604.16379) (arXiv:2604.16379).
+
+> **Note on the ISR dataset.** The paper also reports results on an industrial dataset referred to as ISR. It is proprietary in-house data, so neither the dataset nor its RecBole configuration files are included here. Settings mentioned below for ISR are documented for reference only.
+
 ## RecBole Configuration Files
 The training and evaluation configuration files for the following datasets and models have been saved in this directory in RecBole YAML format.
 
@@ -16,7 +20,7 @@ The training and evaluation configuration files for the following datasets and m
 ## Implementation Environment
 **Framework and Hardware.** All models were implemented using RecBole, a widely-recognized open-source recommendation framework. The experiments were executed on a Ubuntu 22.04 LTS server, equipped with an NVIDIA GeForce RTX A6000 GPU (48GB VRAM). 
 
-**Optimization.** We utilized the Adam optimizer for all neural parameters. To ensure the reproducibility of our results, the global random seed was fixed to $2020$.
+**Optimization.** We utilized the Adam optimizer for all neural parameters. To ensure the reproducibility of our results, the global random seed was fixed to 2020.
 
 ## Dataset Preprocessing and Evaluation Protocol
 **Data Filtering.** Following the common practice in recommendation literature, we applied a **5-core filtering** strategy, removing users and items with fewer than five interactions. In addition, we retained only interactions with
@@ -47,17 +51,17 @@ Following table details the hyperparameter search spaces and the optimal values 
 | | Architecture | 2 Layers, 2 Heads, GELU, Dropout 0.5 | 2 Layers, 2 Heads, GELU, Dropout 0.5 |
 | | Loss Type | Cross Entropy (Full Softmax) | Cross Entropy (Full Softmax) |
 | | Learning Rate | {1e-4, **3e-4**, 5e-4} | {1e-4, **1e-3**, 1e-2} |
-| | Side Features$^{\dagger}$ | [brand, sales type] | [genre] |
+| | Side Features | [brand, sales type] | [genre] |
 | | Pooling Strategy | Sum Pooling | Sum Pooling |
 | **LLMAR (Ours)** | Self-Reflect num | 1 | 1 |
 | | Annotation Bundle Size | 5 | 5 |
-| | Exploit Search Top-$k$ | 5 | 5 |
-| | Explore Search (Social) Top-$k$ | 1 | 1 |
-| | Explore Search (User) Top-$k$ | 1 | 1 |
-| | MMR Diversity ($\lambda$) | 0.5 | 0.5 |
+| | Exploit Search Top-k | 5 | 5 |
+| | Explore Search (Social) Top-k | 1 | 1 |
+| | Explore Search (User) Top-k | 1 | 1 |
+| | MMR Diversity (lambda) | 0.5 | 0.5 |
 | | Self-Reflect Item Input | 5 | 5 |
-| | RRF Constant ($k$) | 60 | 60 |
-| | RRF Candidate Size | Final Top-$k$ $\times$ 10 | Final Top-$k$ $\times$ 10 |
+| | RRF Constant (k) | 60 | 60 |
+| | RRF Candidate Size | Final Top-k × 10 | Final Top-k × 10 |
 
 ## Note
 To use some evaluation metrics, you need to modify the `get_data_struct` method in RecBole's Collector as follows:
